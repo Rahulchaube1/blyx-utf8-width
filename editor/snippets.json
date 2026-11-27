@@ -1,0 +1,12 @@
+{
+  "utf8_width": {
+    "prefix": "utf8_width",
+    "body": "utf8_width(${1:scalar})",
+    "description": "Utf8 Width \u00b7 Return the byte width of a Unicode scalar encoded as UTF-8. Reject surrogate code points and values beyond Unicode."
+  },
+  "Import utf8_width": {
+    "prefix": "use_utf8_width",
+    "body": "use vendor::utf8_width::utf8_width;",
+    "description": "Import the installed Utf8 Width module"
+  }
+}
