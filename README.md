@@ -6,6 +6,9 @@ Return the byte width of a Unicode scalar encoded as UTF-8. Reject surrogate cod
 
 Data integrity, identifiers and formats · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-utf8-width](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-utf8-width.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-utf8-width)
+
 ## Function
 
 ```blyx
